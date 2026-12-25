@@ -9,19 +9,41 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
 </head>
 <body>
-  <header class="bg-indigo-950">
-    <nav class=" flex justify-around pt-8 pb-8 text-white border-b-2 border-b-indigo-900">
-        <h2 class="text-5xl font-extrabold [-webkit-text-stroke:1px_black] ">Tech<span class="bg-gradient-to-bl from-violet-400 via-fuchsia-700 to-orange-300 bg-clip-text text-transparent">Wave</span></h2>
-        <div class=" flex gap-8 items-center ">
+  <header class="bg-[#1A0B2E]">
+    <nav class=" max-[576px]:p-5 max-[576px]:justify-between flex justify-around py-8  text-white border-b-2 border-b-indigo-900">
+        <h2 class="max-[576px]:text-3xl text-5xl  font-extrabold [-webkit-text-stroke:1px_black] ">Tech<span class="bg-gradient-to-bl from-violet-400 via-fuchsia-700 to-orange-300 bg-clip-text text-transparent">Wave</span></h2>
+        <div class=" max-[576px]:hidden flex gap-8 items-center ">
             <a href="" class="">About</a>
             <a href="" class="">Episodes</a>
             <a href="" class="">Host</a>
         </div>
-        <button class="bg-gradient-to-bl from-purple-400 via-pink-600 to-orange-300 px-4 py-3 rounded-3xl font-medium">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+        <button class="max-[576px]:hidden  bg-gradient-to-bl from-purple-400 via-pink-600 to-orange-300 px-4 py-3 rounded-3xl font-medium">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+        <div class="min-[576px]:hidden flex items-center"><img src="./assets/hamburger-menu.png" alt=""></div>
     </nav>
+<!-- banner container -->
+    <section class="relative overflow-hidden max-h-[500px]">
+        <img src="./assets/hero-bg.png" class="w-full">
+  
+        <div class="absolute inset-0 flex justify-center items-center">
+            <div class="relative">
+                <img src="./assets/hero-circle.png" class="w-[300px] max-[576px]:w-[200px]">
+
+                <img src="./assets/microphone.png" class="absolute inset-0 m-auto w-[100px] max-[576px]:w-[70px]">
+            </div>
+        </div>  
+    </section>
     <div class="">
-      <img src="./assets/microphone.png" alt="">
+        <h1 class=" max-[576px]:text-[40px] text-white text-6xl font-extrabold  text-center p-2.5">TechWave</h1>
+        <p class="text-white text-center pb-6 px-8">Your daily dose of tech insights, productivity hacks, and personal growth</p>
+ <!-- buttons -->
+        <div class=" flex justify-center gap-2">
+            <button class=" text-white bg-gradient-to-bl from-purple-400 via-pink-600 to-orange-300 px-4 py-3 rounded-3xl font-medium"><i class="fa-brands fa-spotify"></i> Listen on Spotify</button>
+
+            <button class="  text-[#00FF88] border border-[#00FF88] px-4 py-3 rounded-3xl font-medium"><i class="fa-regular fa-envelope"></i> Subscribe</button>
+        </div>
     </div>
+
+
   </header>  
 </body>
 </html>
